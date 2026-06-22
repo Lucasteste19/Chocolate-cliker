@@ -1,0 +1,196 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #3a1c1c; /* fallback escuro */
+  background-image: url('https://cdn.pixabay.com/photo/2016/10/18/21/22/chocolate-1759724_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff9f2;
+  text-align: center;
+  padding: 30px;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+#money {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+#dps, #clickPowerDisplay {
+  font-size: 1.3em;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+#chocoBtn {
+  font-size: 100px;
+  cursor: pointer;
+  background: rgba(92, 44, 44, 0.85);
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  user-select: none;
+  margin-bottom: 20px;
+  transition: transform 0.1s, background-color 0.3s;
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.3);
+}
+
+#chocoBtn:hover {
+  background: rgba(125, 69, 69, 0.95);
+}
+
+button.upgrade {
+  margin: 5px auto;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(92, 44, 44, 0.85);
+  color: #fff9f2;
+  transition: background-color 0.3s;
+  display: block;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+button.upgrade:hover:not(:disabled) {
+  background-color: rgba(125, 69, 69, 0.95);
+}
+
+button.upgrade:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#keySection {
+  margin-top: 30px;
+  border-top: 1px solid #fff9f2;
+  padding-top: 20px;
+}
+
+#keyInput {
+  padding: 10px;
+  font-size: 1em;
+  width: 80%;
+  max-width: 400px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 0 6px rgba(0,0,0,0.5);
+}
+
+#checkKeyBtn,
+#resetBtn,
+#importBtn,
+#exportBtn {
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(125, 69, 69, 0.85);
+  color: #fff9f2;
+  margin-top: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+  transition: background-color 0.3s;
+}
+
+#checkKeyBtn:hover,
+#resetBtn:hover,
+#importBtn:hover,
+#exportBtn:hover {
+  background-color: rgba(157, 92, 92, 0.95);
+}
+
+#keyStatus {
+  font-weight: bold;
+  margin-top: 10px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+#achievementsContainer {
+  margin-top: 30px;
+  border-top: 1px solid #fff9f2;
+  padding-top: 20px;
+}
+
+#achievementsList {
+  list-style: none;
+  padding: 0;
+}
+
+#achievementsList li {
+  background-color: rgba(92, 44, 44, 0.85);
+  margin: 5px auto;
+  padding: 10px;
+  border-radius: 6px;
+  max-width: 400px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.5);
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.8);
+}
+
+/* Estilo do texto flutuante */
+#floatingTextContainer {
+  position: relative;
+}
+
+.floating-text {
+  position: absolute;
+  color: #fff9f2;
+  font-size: 1.2em;
+  font-weight: bold;
+  animation: floatUp 1s ease-out forwards;
+  pointer-events: none;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
+
+/* Estilo da notificação popup de conquista */
+#achievementPopup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(92, 44, 44, 0.95);
+  color: #fff9f2;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+  box-shadow: 0 0 10px #7d4545;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease-in-out;
+}
+
+
+#prestigeBtn{
+ margin:10px;
+ padding:10px 20px;
+ font-weight:bold;
+}
+#prestigeInfo,#statsPanel{
+ margin:10px;
+ font-size:1.1em;
+}

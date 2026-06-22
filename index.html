@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chocolate Clicker™</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Chocolate Clicker™</h1>
+  <div id="money">R$ 0,00</div>
+
+  <button id="chocoBtn" aria-label="Clique no chocolate">🍫</button>
+  <div id="dps">(0 R$/s)</div>
+  <div id="clickPowerDisplay">(Clique vale R$ 1,00)</div><div id="prestigeInfo">🍪 Prestígio: 0</div><button id="prestigeBtn">🍪 Fazer Prestígio</button><div id="statsPanel"></div>
+
+  <div id="floatingTextContainer"></div>
+
+  <div id="upgradesDPSContainer">
+    <h2>Upgrades de Produção</h2>
+    <div id="upgradesDPS"></div>
+  </div>
+
+  <div id="upgradesClickContainer">
+    <h2>Upgrades de Clique</h2>
+    <div id="upgradesClick"></div>
+  </div>
+
+  <div id="achievementsContainer">
+    <h2>Conquistas Desbloqueadas</h2>
+    <ul id="achievementsList"></ul>
+  </div>
+
+  <button id="exportBtn">📤 Exportar Progresso</button>
+  <button id="importBtn">📥 Importar Progresso</button>
+  <input type="file" id="importFileInput" style="display:none;" />
+
+  <button id="resetBtn">🔁 Resetar Progresso</button>
+
+  <section id="keySection">
+    <h3>Digite sua chave para desbloquear o jogo</h3>
+    <input type="text" id="keyInput" placeholder="Digite a chave aqui" />
+    <button id="checkKeyBtn">Validar Chave</button>
+    <p id="keyStatus"></p>
+    <p>Preço 29,90 PIX para compra: 1049ab90-6b0b-4f39-8254-5e4baed04e67</p>
+    <p>Mande seu comprovante para este Gmail: lucassamuel20253@gmail.com</p>
+  </section>
+
+  <audio id="clickSound" src="https://freesound.org/data/previews/256/256113_3263906-lq.mp3"></audio>
+  <audio id="achievementSound" src="https://freesound.org/data/previews/276/276033_5121236-lq.mp3"></audio>
+  <audio id="specialEventSound" src="https://freesound.org/data/previews/458/458632_963185-lq.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
